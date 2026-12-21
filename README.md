@@ -7,7 +7,7 @@ Daily ensemble forecasting system for temperature, precipitation, extreme events
 ## Daily update
 
 <!-- UPDATE_TIME_START -->
-**Last update: 20/12/2026 11:43 UTC**
+**Last update: 21/12/2026 14:21 UTC**
 <!-- UPDATE_TIME_END -->
 
 Forecasts are updated automatically every day at **06:00 UTC**.
@@ -17,13 +17,13 @@ Latest predictions: [data/predictions/](https://github.com/srxkatsumi/climate-ad
 <!-- FORECAST_TABLE_START -->
 | Model | BCN Min | BCN Max | SP Min | SP Max | MNS Min | MNS Max | Updated | Accuracy D+1 |
 |-------|---------|---------|--------|--------|---------|---------|---------|-------------|
-| Climatology | 14.1 | 22.2 | 16.4 | 25.4 | 25.3 | 31.3 | 20/12/2026 | 100.0% |
-| Random Forest | 8.0 | 17.2 | 18.3 | 26.2 | 25.5 | 31.8 | 20/12/2026 | 70.2% |
-| XGBoost | 7.2 | 18.5 | 17.9 | 27.5 | 25.2 | 31.8 | 20/12/2026 | 74.7% |
-| LightGBM | 6.8 | 18.7 | 18.6 | 28.4 | 25.2 | 31.4 | 20/12/2026 | 73.0% |
-| LSTM | 8.0 | 17.2 | 18.3 | 26.2 | 25.5 | 31.8 | 20/12/2026 | 17.3% |
-| ARIMA | 14.3 | 21.8 | 16.8 | 26.3 | 26.6 | 35.2 | 20/12/2026 | 48.4% |
-| Adaptive Ensemble | 6.6 | 17.2 | 17.5 | 25.1 | 24.9 | 30.5 | 20/12/2026 | 64.6% |
+| Climatology | 14.1 | 22.2 | 16.4 | 25.4 | 25.3 | 31.3 | 21/12/2026 | 100.0% |
+| Random Forest | 7.5 | 16.8 | 18.4 | 29.7 | 25.2 | 31.4 | 21/12/2026 | 69.5% |
+| XGBoost | 6.3 | 19.0 | 19.1 | 31.6 | 24.7 | 31.3 | 21/12/2026 | 72.3% |
+| LightGBM | 6.3 | 19.0 | 19.7 | 31.4 | 24.7 | 31.5 | 21/12/2026 | 71.3% |
+| LSTM | 7.5 | 16.8 | 18.4 | 29.7 | 25.2 | 31.4 | 21/12/2026 | 17.6% |
+| ARIMA | 14.2 | 22.8 | 16.9 | 26.3 | 26.9 | 35.4 | 21/12/2026 | 44.4% |
+| Adaptive Ensemble | 6.6 | 17.2 | 18.6 | 28.0 | 24.7 | 30.3 | 21/12/2026 | 64.6% |
 <!-- FORECAST_TABLE_END -->
 
 ---
